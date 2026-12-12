@@ -1,0 +1,43 @@
+
+# GumCode — Particle Creation
+
+## Command
+`Create_particle`
+
+Used to create custom particles in Minecraft Bedrock.
+
+## Particle Types
+
+Creators can choose:
+- Smoke
+- Snow
+- Tornado
+- Clouds
+- Any other custom particle they want.
+
+## Example
+
+```text
+/
+Create_particle
+
+#particle_look:dynamic and smooth
+#rotate=true/false
+#speed=true/false
+#can_pull=true/false
+#can_pull_what:trees,players,animals and villagers
+#animation-you explain how tornado comes to touch the grass
+```
+
+## Settings
+
+- `#particle_look` — Describes how the particle looks.
+- `#rotate` — Enables or disables rotation.
+- `#speed` — Controls particle speed or tornado strength in MPH.
+- `#can_pull` — Enables or disables pulling.
+- `#can_pull_what` — Defines what can be pulled.
+- `#animation` — Describes how the particle moves.
+
+## Custom Particles
+
+Creators are not limited to the example particle types. They can define other particles too.
