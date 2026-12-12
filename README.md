@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="logo.png" width="250">
+</p>
 # GumCode
 
 **Create Beyond Blocks.**
